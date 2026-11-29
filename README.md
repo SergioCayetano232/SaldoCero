@@ -10,7 +10,7 @@ próxima y, al volver, quién le tiene que dar dinero a quién.
 
 Pruébala aquí: https://saldo-cero-eight.vercel.app/
 
-<!-- <img src="docs/captura.png" alt="SaldoCero en el móvil" width="320"> -->
+<img src="docs/captura.png" alt="Quién paga a quién en un viaje de ejemplo" width="420">
 
 ## Qué hace
 
