@@ -1,4 +1,6 @@
-# SaldoCero 💸
+# SaldoCero
+
+[![Comprobaciones](https://github.com/SergioCayetano232/SaldoCero/actions/workflows/comprobaciones.yml/badge.svg)](https://github.com/SergioCayetano232/SaldoCero/actions/workflows/comprobaciones.yml)
 
 Vuelves de un finde fuera y empieza el lío: que si yo pagué la cena, que si tú
 pusiste la gasolina, que si el hotel lo adelantó aquel. SaldoCero lleva esa
